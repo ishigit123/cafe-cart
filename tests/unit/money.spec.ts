@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-import { addPaise, formatMoney, multiplyPaise, paise, rupees } from '../../src/domain/money'
+import { addPaise, formatMoney, multiplyPaise, paise, rupees } from '../../src/utils/money'
 
 test.describe('money (integer paise)', () => {
   test('converts rupees to paise exactly', () => {

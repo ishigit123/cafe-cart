@@ -12,10 +12,11 @@
     "verbatimModuleSyntax": true,
     "moduleDetection": "force",
     "noEmit": true,
+    "allowImportingTsExtensions": true,
     "jsx": "react-jsx",
     "resolveJsonModule": true,
     "paths": {
-      "@bakery": ["./src/bakeries/butter-bloom/index.ts"]
+      "@bakery": ["./src/clients/butter-bloom/index.ts"]
     },
 
     /* Linting */

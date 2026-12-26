@@ -2,13 +2,13 @@ import { existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
-import { bakeries } from './src/bakeries/registry'
+import { bakeries } from './src/clients/registry.ts'
 
 // Select which bakery to build: VITE_BAKERY_ID=little-crumb npm run build (BAKERY= also works)
 const bakeryId = process.env.VITE_BAKERY_ID ?? process.env.BAKERY ?? 'butter-bloom'
-const bakeryEntry = fileURLToPath(new URL(`./src/bakeries/${bakeryId}/index.ts`, import.meta.url))
+const bakeryEntry = fileURLToPath(new URL(`./src/clients/${bakeryId}/index.ts`, import.meta.url))
 if (!/^[a-z0-9-]+$/.test(bakeryId) || !existsSync(bakeryEntry) || !(bakeryId in bakeries)) {
-  throw new Error(`Unknown bakery "${bakeryId}". Add src/bakeries/${bakeryId}/ and register it in src/bakeries/registry.ts`)
+  throw new Error(`Unknown bakery "${bakeryId}". Add src/clients/${bakeryId}/ and register it in src/clients/registry.ts`)
 }
 
 const escapeHtml = (v: string) =>

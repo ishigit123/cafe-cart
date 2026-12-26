@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test'
-import { bakery } from '../../src/bakeries/butter-bloom/bakery'
-import { catalogue } from '../../src/bakeries/butter-bloom/catalogue'
-import type { CustomCakeRequest } from '../../src/domain/types'
+import { bakery } from '../../src/clients/butter-bloom/config'
+import { catalogue } from '../../src/clients/butter-bloom/catalogue'
+import type { CustomCakeRequest } from '../../src/types/index'
 import {
   buildWhatsappLink,
   cleanText,

@@ -1,4 +1,4 @@
-import { bakery } from '../../src/bakeries/butter-bloom/bakery'
+import { bakery } from '../../src/clients/butter-bloom/config'
 import { whatsappMode } from '../../src/services/whatsapp/whatsapp'
 import { expect, test } from '@playwright/test'
 
@@ -17,7 +17,11 @@ test('cake gallery and enquiry share the selected design', async ({page}) => {
   await items.last().getByText('Request this design').click()
   const dialog=page.getByRole('dialog')
   await expect(dialog.getByText('Strawberry Ribbon')).toBeVisible()
-  await dialog.getByText('Birthday',{exact:true}).click()
+  const birthday = dialog.getByRole('button', { name: 'Birthday', exact: true })
+  // The shared dialog's generic button reset must preserve the choice styling.
+  await expect(birthday).toHaveCSS('border-top-style', 'solid')
+  await birthday.click()
+  await expect(birthday).toHaveAttribute('aria-pressed', 'true')
   const date=dialog.locator('input[type=date]')
   await date.fill((await date.getAttribute('min'))!)
   await dialog.getByText('Delivery',{exact:true}).click()

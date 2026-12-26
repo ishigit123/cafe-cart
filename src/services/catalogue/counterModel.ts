@@ -1,7 +1,7 @@
 // Pure logic behind the "At the counter" shelf. No React, no DOM: unit tested.
 
-import { formatMoney } from '../../domain/money'
-import type { Category, CounterConfig, ImageSource, Product, ProductPresentation } from '../../domain/types'
+import { formatMoney } from '../../utils/money'
+import type { Category, CounterConfig, ImageSource, Product, ProductPresentation } from '../../types/index'
 
 /* ------------------------------------------------------------ selection */
 

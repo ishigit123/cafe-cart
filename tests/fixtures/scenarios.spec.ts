@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 
-// Alternative catalogues from src/bakeries/test-fixtures (?fixture=…), all
+// Alternative catalogues from src/clients/test-fixtures (?fixture=…), all
 // rendered by the same components as the demo.
 
 const shelf = (page: Page) => page.getByRole('region', { name: /on the shelf/ })

@@ -1,4 +1,4 @@
-import { bakery } from '../../src/bakeries/butter-bloom/bakery'
+import { bakery } from '../../src/clients/butter-bloom/config'
 import { expect, test } from '@playwright/test'
 
 // Phase 2 / 2.5: header + hero. Runs in every e2e project (360, 390, 768, 1024, 1440, 1920, reduced motion).

@@ -32,3 +32,8 @@ test-results/
 playwright-report/
 blob-report/
 dist-fixtures
+
+review/
+.env*
+!.env.example
+dist-review/

@@ -1,4 +1,4 @@
-import { bakery } from '../../src/bakeries/butter-bloom/bakery'
+import { bakery } from '../../src/clients/butter-bloom/config'
 import { expect, test } from '@playwright/test'
 
 // Phase 2.5: hero content, ornaments, marquee and the category preview.

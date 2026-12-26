@@ -39,15 +39,15 @@ export default defineConfig({
       testDir: './tests/e2e',
       use: { ...viewport(390, 844, true), contextOptions: { reducedMotion: 'reduce' } },
     },
-    // Alternative catalogues (src/bakeries/test-fixtures), served from a second build.
+    // Alternative catalogues (src/clients/test-fixtures), served from a second build.
     { name: 'fixtures-390', testDir: './tests/fixtures', use: { ...viewport(390, 844, true), baseURL: fixturesURL } },
     { name: 'fixtures-1440', testDir: './tests/fixtures', use: { ...viewport(1440, 900), baseURL: fixturesURL } },
   ],
   webServer: {
     // Tests run against the production build (vite preview), which also avoids
     // Vite 8's single-dev-server lock while `npm run dev` is open.
-    // scripts/test-servers.mjs also builds and serves the fixture bakery on FIXTURES_PORT.
-    command: 'npm run build && node scripts/test-servers.mjs',
+    // scripts/testing/test-servers.mjs also builds and serves the fixture bakery on FIXTURES_PORT.
+    command: 'npm run build && node scripts/testing/test-servers.mjs',
     url: baseURL,
     reuseExistingServer: !process.env.CI,
     timeout: 180_000,

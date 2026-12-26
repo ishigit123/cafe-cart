@@ -277,7 +277,7 @@ test('the shelf never causes horizontal page scrolling', async ({ page }) => {
 test('category images come from the art pack; shelf products keep their own cutouts', async ({ page }) => {
   await settled(page)
   const navSrc = await categories(page).locator('img').first().getAttribute('src')
-  expect(navSrc).toContain('shared/phase-3/categories/cakes.webp')
+  expect(navSrc).toContain('shared/categories/cakes.webp')
   const shelfSrc = await centre(page).locator('img').getAttribute('src')
   expect(shelfSrc).toContain('products/cherry-kiss-sticker.webp')
   await expect(shelf(page).locator('img[src*="shelf/walnut.webp"]')).toHaveCount(1)

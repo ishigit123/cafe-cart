@@ -1,8 +1,8 @@
 import { expect, test } from '@playwright/test'
-import { bakery } from '../../src/bakeries/butter-bloom/bakery'
-import { catalogue } from '../../src/bakeries/butter-bloom/catalogue'
-import { rupees } from '../../src/domain/money'
-import type { Catalogue, Category, Product } from '../../src/domain/types'
+import { bakery } from '../../src/clients/butter-bloom/config'
+import { catalogue } from '../../src/clients/butter-bloom/catalogue'
+import { rupees } from '../../src/utils/money'
+import type { Catalogue, Category, Product } from '../../src/types/index'
 import { createLocalCatalogue } from '../../src/services/catalogue/catalogueRepository'
 import {
   displayImage,
@@ -17,7 +17,7 @@ import {
   shortestStep,
   stepIndex,
 } from '../../src/services/catalogue/counterModel'
-import { validateConfig } from '../../src/services/config/validateConfig'
+import { validateConfig } from '../../src/services/validation/validateConfig'
 
 const clone = <T>(v: T): T => structuredClone(v)
 const product = (id: string) => catalogue.products.find((p) => p.id === id)!

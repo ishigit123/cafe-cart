@@ -5,7 +5,7 @@
 //  - Nothing is ever sent automatically; the visitor reviews and sends in WhatsApp.
 //  - No personal data is logged or persisted here.
 
-import { addPaise, formatMoney, multiplyPaise, type Paise } from '../../domain/money'
+import { addPaise, formatMoney, multiplyPaise, type Paise } from '../../utils/money'
 import type {
   Bakery,
   CustomCakeConfig,
@@ -14,8 +14,8 @@ import type {
   Option,
   Product,
   ProductVariant,
-} from '../../domain/types'
-import { formatIsoDate, isIsoDate } from '../dates/bakeryCalendar'
+} from '../../types/index'
+import { formatIsoDate, isIsoDate } from '../calendar/bakeryCalendar'
 
 /** E.164 without "+": country code + number, 8–15 digits, no leading zero. */
 const WHATSAPP_DIGITS = /^[1-9]\d{7,14}$/

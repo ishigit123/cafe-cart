@@ -1,5 +1,5 @@
-﻿import { expect, test } from '@playwright/test'
-import { bakery } from '../../src/bakeries/butter-bloom/bakery'
+import { expect, test } from '@playwright/test'
+import { bakery } from '../../src/clients/butter-bloom/config'
 import { normaliseWhatsappDigits, whatsappMode } from '../../src/services/whatsapp/whatsapp'
 
 test('live recipient and message for every entry point without external navigation', async ({page,context}) => {

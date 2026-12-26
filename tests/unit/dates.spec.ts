@@ -9,7 +9,7 @@ import {
   nowInZone,
   validateOrderDate,
   weekdayOf,
-} from '../../src/services/dates/bakeryCalendar'
+} from '../../src/services/calendar/bakeryCalendar'
 
 const IST = 'Asia/Kolkata'
 const rules = {

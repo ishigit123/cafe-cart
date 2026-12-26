@@ -3,7 +3,7 @@
 // HttpCatalogueRepository (Spring Boot API) can implement the same interface,
 // e.g. by fetching once and passing the JSON to createLocalCatalogue().
 
-import type { Catalogue, Category, Product } from '../../domain/types'
+import type { Catalogue, Category, Product } from '../../types/index'
 
 export interface CatalogueRepository {
   /** Enabled categories that have at least one available product, in display order. */

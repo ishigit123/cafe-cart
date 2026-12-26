@@ -1,14 +1,14 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { expect, test } from '@playwright/test'
-import { bakery } from '../../src/bakeries/butter-bloom/bakery'
-import { catalogue } from '../../src/bakeries/butter-bloom/catalogue'
-import { MENU_CUTOUT_SIZE, MENU_FRAMED_SIZE } from '../../src/bakeries/shared/assets'
-import { rupees } from '../../src/domain/money'
-import type { Bakery, Catalogue } from '../../src/domain/types'
+import { bakery } from '../../src/clients/butter-bloom/config'
+import { catalogue } from '../../src/clients/butter-bloom/catalogue'
+import { MENU_CUTOUT_SIZE, MENU_FRAMED_SIZE } from '../../src/clients/shared/assets'
+import { rupees } from '../../src/utils/money'
+import type { Bakery, Catalogue } from '../../src/types/index'
 import { createLocalCatalogue } from '../../src/services/catalogue/catalogueRepository'
-import { contrastRatio } from '../../src/services/config/colour'
-import { resolveFeatures } from '../../src/services/config/features'
-import { validateConfig } from '../../src/services/config/validateConfig'
+import { contrastRatio } from '../../src/services/validation/colour'
+import { resolveFeatures } from '../../src/services/validation/features'
+import { validateConfig } from '../../src/services/validation/validateConfig'
 
 const clone = <T>(v: T): T => structuredClone(v)
 const errors = (b: Bakery, c: Catalogue) => validateConfig(b, c).filter((i) => i.level === 'error')

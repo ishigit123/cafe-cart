@@ -1,4 +1,4 @@
-import { bakery } from '../../src/bakeries/butter-bloom/bakery'
+import { bakery } from '../../src/clients/butter-bloom/config'
 import { whatsappMode } from '../../src/services/whatsapp/whatsapp'
 import { expect, test } from '@playwright/test'
 
