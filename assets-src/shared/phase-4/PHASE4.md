@@ -1,0 +1,14 @@
+# Phase 4 • Product scrapbook
+Read the existing project brief, catalogue and Phase 3 code. Implement Phase 4 only. Preserve the header, landing page, shelf and client build isolation. If Phase 3 has no working product selection yet, report the dependency first.
+
+Inspect both reference images in this folder and the right half of reference/product-carousel.png in the project. Build responsive, semantic React UI with the existing design tokens. Keep reference images out of production. Import the five shared SVGs as decorative images. Tile paper over cream, repeat brass rings down the desktop spine or mobile left margin, angle tape slightly and use the arrow only for optional captions. Hide decoration if it obscures content.
+
+Map cherry-kiss and iced-latte to the corresponding Butter & Bloom products through configuration only. Each folder contains generated demo images numbered 0 to 3, with 0 primary. Cake order is whole, cream detail, slice, overhead. Latte order is glass, espresso pour, ice detail, overhead. Add accurate alt text. Keep originals separate from shelf stickers. Other clients supply their own photos. No cross-client fallback. No dietary claims inferred from images.
+
+Open from the centred item, Open scrapbook or View all. Use an accessible modal with focus containment, labelled close, Escape, scroll preservation and focus restoration. Desktop uses two pages, mobile one scrollable page. Respect safe areas. Animate the selected item lifting and crossfading into the main photo in 350ms. Previous and next turn within visible items in this category, with a restrained 300ms page turn. No mirrored text. Hide navigation for one item. Sync shelf selection on close. Preserve the entry point and scroll. Skip animations under reduced motion.
+
+Handle one photograph as a single framed print, two as a pair, three as a collage, four with a fourth thumbnail, more with a visible +N gallery control. Zoom opens all images with keyboard controls and a separate close action. Keep cropped subjects visible and provide uncropped zoom. Use a product cutout fallback if no photographs exist.
+
+Render only configured variants, prep time, personalisation and units. Treat the mockup options and prices as illustrative. Use valid variant combinations and integer paise for unit price times positive quantity. Reset stale options on navigation. Show an editable review before opening WhatsApp, including product, choices, quantity and estimated total. Encode the edited message on explicit click. When the phone is empty show copy-only demo mode. Never send automatically or imply confirmation. No backend, payment or custom cake wizard.
+
+Run build, typecheck, lint and tests. Check 360, 390, 768 and 1440px, keyboard and reduced motion, a long name, 1/2/3/4/5+ photos, single item, rapid page turns, prices, no number and encoded message without sending. Capture review/phase-4 screenshots and report any gaps.

@@ -1,0 +1,77 @@
+{
+  "cherry-kiss": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "White frosting and loose shavings intact."
+  },
+  "midnight-fudge": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Clean edge on cream and espresso."
+  },
+  "lemon-cloud": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Cream frosting intact."
+  },
+  "cappuccino": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Handle hole removed; cream saucer intact."
+  },
+  "iced-latte": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Clean edge on cream and espresso."
+  },
+  "hot-cocoa": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Handle hole removed; whipped cream intact."
+  },
+  "classic-butter-croissant": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Soft cast shadow kept at the base; reads as the sticker ledge."
+  },
+  "almond-croissant": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Soft cast shadow kept at the base."
+  },
+  "chocolate-croissant": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Soft cast shadow kept at the base."
+  },
+  "chocolate-chip-cookie": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Clean edge on cream and espresso."
+  },
+  "double-cocoa-cookie": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Clean edge on cream and espresso."
+  },
+  "oat-cookie": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Clean edge on cream and espresso."
+  },
+  "fudge-square": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Clean edge on cream and espresso."
+  },
+  "walnut-brownie": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Clean edge on cream and espresso."
+  },
+  "blondie": {
+    "status": "accepted",
+    "reviewedOn": "2026-12-20",
+    "note": "Clean edge on cream and espresso."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "shelf": "web/shelf/walnut.webp",
+  "categories": [
+    {
+      "id": "cakes",
+      "image": "web/categories/cakes.webp",
+      "decorations": [
+        "web/decorations/cherries.webp",
+        "web/decorations/vanilla.webp"
+      ]
+    },
+    {
+      "id": "beverages",
+      "image": "web/categories/beverages.webp",
+      "decorations": [
+        "web/decorations/coffee-bean.webp"
+      ]
+    },
+    {
+      "id": "croissants",
+      "image": "web/categories/croissants.webp",
+      "decorations": [
+        "web/decorations/wheat.webp"
+      ]
+    },
+    {
+      "id": "cookies",
+      "image": "web/categories/cookies.webp",
+      "decorations": [
+        "web/decorations/chocolate.webp"
+      ]
+    },
+    {
+      "id": "brownies",
+      "image": "web/categories/brownies.webp",
+      "decorations": [
+        "web/decorations/chocolate.webp"
+      ]
+    }
+  ]
+}

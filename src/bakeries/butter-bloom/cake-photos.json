@@ -1,0 +1,56 @@
+[
+  {
+    "id": "bb-001",
+    "file": "cherry-bow.png",
+    "name": "The Cherry Bow",
+    "alt": "Ivory cake with piped swags, burgundy bows and a ring of red cherries",
+    "width": 895,
+    "height": 1120,
+    "enabled": true
+  },
+  {
+    "id": "bb-002",
+    "file": "floral-dream.png",
+    "name": "Wildflower Garden",
+    "alt": "Cream cake decorated with delicate yellow daisies and lilac flowers",
+    "width": 895,
+    "height": 1120,
+    "enabled": true
+  },
+  {
+    "id": "bb-003",
+    "file": "chocolate-birthday.png",
+    "name": "Chocolate Truffle",
+    "alt": "Dark chocolate drip cake topped with truffles and curled chocolate shavings",
+    "width": 895,
+    "height": 1120,
+    "enabled": true
+  },
+  {
+    "id": "bb-004",
+    "file": "vintage-heart.png",
+    "name": "Vintage Rose Heart",
+    "alt": "Heart-shaped pink cake with scalloped piping and tiny ivory bows",
+    "width": 895,
+    "height": 1120,
+    "enabled": true
+  },
+  {
+    "id": "bb-005",
+    "file": "minimalist-bento.png",
+    "name": "Daisy Bento",
+    "alt": "Small sage green cake with white daisies and a single cherry in a picnic box",
+    "width": 895,
+    "height": 1120,
+    "enabled": true
+  },
+  {
+    "id": "bb-006",
+    "file": "strawberry-ribbon.png",
+    "name": "Strawberry Ribbon",
+    "alt": "Fresh strawberries on a cream cake tied with a pale pink ribbon",
+    "width": 895,
+    "height": 1120,
+    "enabled": true
+  }
+]

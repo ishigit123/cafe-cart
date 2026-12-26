@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="%BAKERY_LANG%">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>%BAKERY_TITLE%</title>
+    <meta name="description" content="%BAKERY_DESCRIPTION%" />
+    <meta name="theme-color" content="%BAKERY_THEME%" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="%BAKERY_TITLE%" />
+    <meta property="og:description" content="%BAKERY_DESCRIPTION%" />
+    <meta property="og:image" content="%BAKERY_OG%" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    %BAKERY_PRELOAD%
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="font: 18px/1.5 Georgia, serif; padding: 24px; color: #482414">
+        This bakery menu needs JavaScript to browse and prepare enquiries.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+/* Placed relative to the shelf, not the full-width stage, so accents stay
+   close to the products on wide screens. */
+.layer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: var(--shelf-w);
+  translate: -50% 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.item {
+  position: absolute;
+  width: calc(var(--box) * var(--size));
+  translate: -50% -50%;
+}
+
+/* Two nested layers so a motion can combine two loops of different lengths
+   (a drift wanders instead of repeating one line). */
+.motion {
+  display: block;
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: auto;
+  rotate: var(--rot);
+  filter: drop-shadow(0 4px 4px rgb(72 36 20 / 0.18));
+}
+
+/* float: a gentle bob with a slight rock (chocolate, vanilla) */
+[data-motion='float'] .img {
+  animation: float var(--float-dur) ease-in-out var(--float-delay) infinite alternate;
+}
+
+/* drift: two loops of different lengths, so the path never quite repeats (coffee beans) */
+[data-motion='drift'] .motion {
+  animation: drift-x calc(var(--float-dur) * 1.37) ease-in-out var(--float-delay) infinite alternate;
+}
+
+[data-motion='drift'] .img {
+  animation: float var(--float-dur) ease-in-out var(--float-delay) infinite alternate;
+}
+
+/* sway: a slow rock from the base, like a stalk in a draught (wheat) */
+[data-motion='sway'] .motion {
+  transform-origin: 50% 92%;
+  animation: sway calc(var(--float-dur) * 1.15) ease-in-out var(--float-delay) infinite alternate;
+}
+
+/* swing: a small pendulum from the stem (cherries) */
+[data-motion='swing'] .motion {
+  transform-origin: 50% 10%;
+  animation: swing var(--float-dur) ease-in-out var(--float-delay) infinite alternate;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(calc(var(--float-px) / -2)) rotate(-3deg);
+  }
+  to {
+    transform: translateY(calc(var(--float-px) / 2)) rotate(3deg);
+  }
+}
+
+@keyframes drift-x {
+  from {
+    transform: translateX(calc(var(--float-px) * -0.6)) rotate(-6deg);
+  }
+  to {
+    transform: translateX(calc(var(--float-px) * 0.6)) rotate(6deg);
+  }
+}
+
+@keyframes sway {
+  from {
+    transform: rotate(-4deg);
+  }
+  to {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes swing {
+  from {
+    transform: rotate(-5deg);
+  }
+  to {
+    transform: rotate(5deg);
+  }
+}
+
+/* nothing moves while the shelf is offscreen */
+.layer[data-paused] .motion,
+.layer[data-paused] .img {
+  animation-play-state: paused;
+}
+
+@media (max-width: 599px) {
+  .wideOnly {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion,
+  .img {
+    animation: none !important;
+  }
+}

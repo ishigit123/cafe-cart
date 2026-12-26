@@ -1,0 +1,60 @@
+.box {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* every presentation stands on the bottom edge of its box */
+  object-position: 50% 100%;
+  user-select: none;
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+.sticker .img,
+.cutout .img {
+  /* a whisper of depth; the contact shadow underneath does the real work */
+  filter: drop-shadow(0 2px 2px rgb(72 36 20 / 0.12));
+}
+
+.cssOutline .img {
+  filter: url(#bb-sticker-outline) drop-shadow(0 2px 2px rgb(72 36 20 / 0.12));
+}
+
+/* Framed: the original photograph on a slightly tilted paper print. */
+.framed {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.framed .img {
+  position: relative;
+  inset: auto;
+  width: 82%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 50%;
+  padding: 5%;
+  padding-bottom: 12%;
+  background: #fffbf2;
+  box-shadow:
+    0 1px 0 rgb(72 36 20 / 0.08),
+    0 10px 18px -12px rgb(72 36 20 / 0.55);
+  transform: rotate(-1.5deg);
+}
+
+/* Transparent images stand on their visible base, not on the empty margin
+   left below it (see UrlImage.baseInset). */
+.sticker .img,
+.cutout .img {
+  translate: 0 var(--base-inset, 0%);
+}

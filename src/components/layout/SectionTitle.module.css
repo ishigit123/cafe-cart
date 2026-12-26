@@ -1,0 +1,20 @@
+.wrap {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.4vw, 32px);
+}
+
+.rule {
+  flex: 1;
+  height: 1px;
+  background: color-mix(in srgb, var(--color-line) 80%, transparent);
+}
+
+.title {
+  font-size: var(--text-h2);
+  font-style: italic;
+  font-weight: 450;
+  font-variation-settings: 'opsz' 96;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}

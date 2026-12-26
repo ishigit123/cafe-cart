@@ -1,0 +1,31 @@
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-6);
+  padding-block: var(--space-6) var(--space-7);
+  border-top: 1px solid color-mix(in srgb, var(--color-line) 70%, transparent);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 560;
+  font-size: 1.5rem;
+}
+
+.demo {
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-soft);
+}
+
+.top {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--color-burgundy);
+  text-underline-offset: 4px;
+}

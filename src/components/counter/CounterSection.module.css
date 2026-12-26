@@ -1,0 +1,39 @@
+.section {
+  position: relative;
+  padding-top: clamp(20px, 2.8vw, 36px);
+  overflow-x: clip;
+}
+
+/*
+  The category tint. Full-bleed, feathered at top and bottom so it melts into
+  the page cream with no visible edge, and cross-faded on category change.
+*/
+.band {
+  position: relative;
+  padding-block: clamp(4px, 1vw, 12px) clamp(40px, 6vw, 72px);
+}
+
+.band::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--counter-tint);
+  -webkit-mask: linear-gradient(180deg, transparent, #000 26%, #000 74%, transparent);
+  mask: linear-gradient(180deg, transparent, #000 26%, #000 74%, transparent);
+  transition: background-color 650ms ease;
+}
+
+.description {
+  max-width: 34rem;
+  margin: 0 auto var(--space-3);
+  padding-inline: var(--gutter);
+  text-align: center;
+  color: var(--color-ink-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .band::before {
+    transition: none;
+  }
+}

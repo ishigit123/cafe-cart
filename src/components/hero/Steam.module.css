@@ -1,0 +1,94 @@
+.steam {
+  position: absolute;
+  width: calc(6.4% * var(--steam-scale, 1));
+  aspect-ratio: 60 / 120;
+  transform: translate(-50%, -100%);
+  pointer-events: none;
+}
+
+.steam svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform-origin: 50% 100%;
+  /* slow lateral sway, out of phase with the rise */
+  animation: sway calc(var(--steam-dur) * 1.9) ease-in-out infinite alternate;
+  animation-delay: calc(var(--steam-delay) * -2.3);
+}
+
+.drift {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: drift var(--steam-dur) cubic-bezier(0.3, 0.1, 0.45, 1) infinite;
+  animation-delay: var(--steam-delay);
+  opacity: 0;
+}
+
+.strand {
+  fill: none;
+  stroke: #fffbf3;
+  stroke-linecap: round;
+  stroke-dasharray: 0.42 1;
+  stroke-dashoffset: 0.42;
+  animation: travel var(--steam-dur) cubic-bezier(0.35, 0.15, 0.5, 1) infinite;
+  animation-delay: var(--steam-delay);
+}
+
+.strandA {
+  stroke-width: 4.2;
+}
+
+.strandB {
+  stroke-width: 2.8;
+  opacity: 0.75;
+  animation-delay: calc(var(--steam-delay) + var(--steam-dur) * 0.38);
+}
+
+/* the visible dash climbs the strand */
+@keyframes travel {
+  from {
+    stroke-dashoffset: 0.42;
+  }
+  to {
+    stroke-dashoffset: -0.6;
+  }
+}
+
+/* the whole wisp lifts, loosens and fades out */
+@keyframes drift {
+  0% {
+    opacity: 0;
+    transform: translateY(4%) scaleX(0.85);
+  }
+  22% {
+    opacity: 0.95;
+  }
+  65% {
+    opacity: 0.6;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-14%) scaleX(1.3);
+  }
+}
+
+@keyframes sway {
+  from {
+    transform: translateX(-9%) skewX(-5deg);
+  }
+  to {
+    transform: translateX(9%) skewX(4deg);
+  }
+}
+
+:global([data-ambient='off']) .steam svg,
+:global([data-ambient='off']) .drift,
+:global([data-ambient='off']) .strand {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .steam {
+    display: none;
+  }
+}

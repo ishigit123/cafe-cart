@@ -1,0 +1,27 @@
+.story {
+  max-width: 44rem;
+  padding-block: var(--section-gap);
+  text-align: center;
+}
+
+.storyTitle {
+  margin-bottom: var(--space-5);
+  font-size: var(--text-h2);
+  font-style: italic;
+  font-weight: 450;
+}
+
+.storyText {
+  margin-inline: auto;
+  max-width: 60ch;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--color-ink-soft);
+}
+
+.storySignature {
+  margin-top: var(--space-5);
+  font-family: var(--font-hand);
+  font-size: 1.75rem;
+  color: var(--color-ink-soft);
+}
